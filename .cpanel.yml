@@ -1,5 +1,6 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/murugadi/wed/
-    - /usr/bin/rsync -a --exclude='.git' --exclude='node_modules' --exclude='.cpanel.yml' --exclude='.env' ./ $DEPLOYPATH
+    - export DEPLOY_PATH=/home/murugadi/wed/
+    - /bin/mkdir -p "$DEPLOY_PATH"
+    - /usr/bin/tar --exclude='./.git' --exclude='./.cpanel.yml' --exclude='./node_modules' -cf - . | /usr/bin/tar -xf - -C "$DEPLOY_PATH"
