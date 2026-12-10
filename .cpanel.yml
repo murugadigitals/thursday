@@ -2,4 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/murugadi/wed/
-    - /usr/bin/rsync -a --exclude='.git' --exclude='node_modules' --exclude='.cpanel.yml' --exclude='.env' ./ $DEPLOYPATH
+    - /usr/bin/rsync -av --exclude='.git/' --exclude='.cpanel.yml' --exclude='node_modules/' --exclude='.env' ./ $DEPLOYPATH
