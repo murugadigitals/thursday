@@ -1,0 +1,17 @@
+{
+  "name": "msdigitals",
+  "version": "1.0.0",
+  "description": "Ms Digitals Website",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "path": "^0.12.7"
+  }
+}
